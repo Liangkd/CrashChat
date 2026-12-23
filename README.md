@@ -21,6 +21,12 @@
 - [25.12.18] Release the initial version of **CrashChat**.
 
 
+## 🔗 Related Works from Our Group
+
+- **[NACrash](https://github.com/Liangkd/NACrash)**: A Densely Annotated North American Crash Video Dataset and Benchmark for Multimodal Large Language Models. [![WACV](https://img.shields.io/badge/WACV-2027-4B8BBE.svg)](https://github.com/Liangkd/NACrash) [![Project Page](https://img.shields.io/badge/Project-Page-990000.svg)](https://liangkd.github.io/NACrash/) [![GitHub](https://img.shields.io/github/stars/Liangkd/NACrash?style=social)](https://github.com/Liangkd/NACrash)
+- **[CCFM](https://github.com/KELISBU/CCFM)**: Collision-Constrained Flow Matching for Safety-Critical Scenario Generation. [![ECCV](https://img.shields.io/badge/ECCV-2026-4B8BBE.svg)](https://github.com/KELISBU/CCFM) [![arXiv](https://img.shields.io/badge/Arxiv-2607.04451-AD1C18.svg?logo=arXiv)](https://arxiv.org/abs/2607.04451) [![GitHub](https://img.shields.io/github/stars/KELISBU/CCFM?style=social)](https://github.com/KELISBU/CCFM)
+
+
 ## 🌟 Introduction
 - **CrashChat** is a Multimodal Large Language Model specifically designed for traffic crash video analysis. Our model incorporates three key architectural contributions: 
   - (1) a multitask learning approach designed to effectively inject the comprehensive knowledge of crash video analysis into VideoLLaMA3;
